@@ -1,14 +1,14 @@
 # My-Approach-of-Serial-Polling-using-Switch-Case
-This repository demonstrates a structured approach to serial communication parsing on Arduino/ESP32 using state machines and switch-case logic. It focuses on:
+This repository demonstrates a structured approach to handling serial communication on microcontrollers using a switch-case state machine. It includes:
 
-Polling and filtering serial data in real-time.
+Serial polling to read structured frames from a byte stream.
 
-Processing fixed-length frames with Start-of-Frame (SOF), Address, Feature, Function, End-of-Frame (EOF).
+State machine design to parse [SOF]:[Address]:[Feature]:[Function]:[EOF] frames.
 
-Handling valid and invalid bytes efficiently.
+Error handling for unknown addresses, features, or functions.
 
-Best practices for state management to prevent resource waste or misinterpretation.
+Efficient resynchronization to ensure robust communication.
 
-Example code using Arduino IDE / PlatformIO.
+Arduino-friendly implementation that can be adapted to multiple devices or sensors.
 
-It is intended as a learning resource and reference for building robust serial communication protocols.
+This project highlights my ability to design reliable embedded communication protocols, write clean, maintainable code, and structure projects for clarity and reusability.
